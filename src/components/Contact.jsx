@@ -2,8 +2,8 @@ import { useState } from 'react'
 import { GithubIcon, LinkedinIcon, InstagramIcon, TwitterIcon, SendIcon } from './Icons'
 
 const contactInfo = [
-  { icon: '📧', label: 'Email', value: 'tanu.mishra@dev.com' },
-  { icon: '📍', label: 'Location', value: 'India' },
+  { icon: '📧', label: 'Email', value: 'tanu86169@gmail.com' },
+  { icon: '📍', label: 'Location', value: 'Kanpur' },
   { icon: '💼', label: 'Status', value: 'Open to Opportunities' },
 ]
 
