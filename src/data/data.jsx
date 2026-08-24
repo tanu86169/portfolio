@@ -96,6 +96,17 @@ export const techStack = [
 // ─── Projects ────────────────────────────────────────────────────────────────
 export const projects = [
   {
+    title: "Estailo Jewelry Store",
+    description:
+      "A polished e-commerce experience for discovering jewelry and fashion accessories, with curated collections and shopping flows.",
+    tech: ["React", "Vite", "E-commerce", "Responsive UI"],
+    emoji: <ShoppingCart size={40} />,
+    image: "/e-commerce-theme.png",
+    live: "https://estailo.vercel.app/",
+    github: "https://github.com/tanu86169",
+    featured: true,
+  },
+  {
     title: "Forever E-Commerce",
     description:
       "Full-stack e-commerce platform with cart, payments, and admin dashboard.",
